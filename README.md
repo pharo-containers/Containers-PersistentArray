@@ -1,8 +1,10 @@
 # Containers-PersistentArray
 
-A purely functional Persistent Array providing **guaranteed O(log N) time and space complexity** per update. Every modification returns a new version handle without mutating prior state, enabling safe structural sharing across versions.
+[![CI](https://github.com/pharo-containers/Containers-PersistentArray/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-PersistentArray/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-![Pharo 14+](https://img.shields.io/badge/Pharo-14%2B-informational) ![License MIT](https://img.shields.io/badge/License-MIT-success)
+A purely functional Persistent Array providing **guaranteed O(log N) time and space complexity** per update. Every modification returns a new version handle without mutating prior state, enabling safe structural sharing across versions.
 
 ---
 
@@ -41,7 +43,7 @@ To install `Containers-PersistentArray`, open the Playground (`Ctrl + O + W`) in
 ```smalltalk
 Metacello new
   baseline: 'ContainersPersistentArray';
-  repository: 'github://pharo-containers/Containers-PersistentArray/src';
+  repository: 'github://pharo-containers/Containers-PersistentArray:v1.0.0/';
   load.
 ```
 
@@ -52,7 +54,7 @@ Add the following snippet to your own Metacello baseline or configuration:
 ```smalltalk
 spec
   baseline: 'ContainersPersistentArray'
-  with: [ spec repository: 'github://pharo-containers/Containers-PersistentArray/src' ].
+  with: [ spec repository: 'github://pharo-containers/Containers-PersistentArray:v1.0.0/' ].
 ```
 
 ---
